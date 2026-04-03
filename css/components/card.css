@@ -1,0 +1,36 @@
+.cards {
+  display: flex;
+  flex-wrap: wrap; 
+  justify-content: center; /* Pour centrer les cartes sur la ligne */
+}
+
+/* Le style de chaque carte individuelle */
+.card {
+  flex-basis: 250px;
+  flex-grow: 1;
+  display: flex;
+  align-items: center; /* Aligne l'image et le texte verticalement */
+  justify-content: flex-start; /* Aligne le contenu au début de la carte */
+  padding: 20px;
+  margin: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  background-color: white;
+  border-radius: 8px;
+}
+
+/* LE NOUVEAU CODE POUR TES IMAGES EST ICI */
+.card img {
+  width: 80px;         /* Taille de l'image */
+  height: 80px;        /* Taille de l'image */
+  object-fit: cover;   /* Évite que l'image soit déformée */
+  border-radius: 4px;  /* Un petit arrondi sur les coins de l'image */
+  margin-right: 20px;  /* Espace entre l'image et le texte */
+}
+
+/* Le style du texte à côté de l'image */
+.card h3 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: bold;
+  color: #333;
+}
